@@ -1,6 +1,6 @@
 # AI TCO calculator
 
-**Download [calculator.html](https://github.com/suhan3z/ai-tco-calculator/raw/refs/heads/main/calculator.html), then open the saved file in your browser.**
+**Download [calculator.html](https://github.com/suhan3z/ai-tco-calculator/releases/latest/download/calculator.html), then open the saved file in your browser.**
 
 One HTML file with embedded CSS and ordinary JavaScript. No server, build, package installation, API key or account is required. GitHub displays source; download the file to run it. GitHub Pages is not enabled.
 
