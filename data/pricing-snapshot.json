@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-17",
+  "usdRub": 82.5143,
+  "hardwareBasis": "Russian comparable public seller quotes converted to USD; platform budgets separately allocated. B300 is a single from-price, not a market average.",
+  "apiBasis": "OpenRouter published quotes on 2026-11-17. Qwen3.8-27B selected DeepInfra BF1625%promo; expiry unknown.",
+  "references": [
+    "https://openrouter.ai/api/v1/models",
+    "https://openrouter.ai/api/v1/models/qwen/qwen3.8-27b/endpoints",
+    "https://www.cbr.ru/currency_base/daily/",
+    "https://huggingface.co/Qwen/Qwen3.8-27B",
+    "https://recipes.vllm.ai/Qwen/Qwen3.8-27B",
+    "https://www.servermoll.ru/catalog/servers/supermicro-sys-822gs-nb3rt-hgx-b300-nvl8-8nvme-1/"
+  ],
+  "eurUsd": {
+    "value": 1.1014,
+    "date": "2026-11-16",
+    "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  "countryPresets": {
+    "ru": {
+      "hardware": "3 comparable RF quotes per PRO/H200; seller VAT included. Platforms 250000/400000/6000000 RUB. B300 single from-price73361100 RUB.",
+      "salaries": {
+        "devopsRub": 250000,
+        "mlRub": 300000,
+        "basis": "Selected budget values within Antal2025–2026 gross ranges; not observed medians.",
+        "reference": "https://antaltalent.ru/wp-content/uploads/2025/10/RUS_Job_market_25-26.pdf"
+      },
+      "electricity": {
+        "rubKwh": 10,
+        "basis": "Editable planning value; regional commercial comparator Oct2026 Novosibirsk LV<670kW 8.42637RUB/kWh excludingVAT, not national average.",
+        "reference": "https://nskes.ru/upload/iblock/4e1/9xmtkfld38c5wb3kl2b9psiorqizwnvb/PUNTS_Oktyabr-2026.xlsx"
+      }
+    },
+    "us": {
+      "hardware": {
+        "proUsd": 16000,
+        "proAvailability": "out of stock, manufacturer anchor used for budget",
+        "proSource": "https://marketplace.nvidia.com/en-us/enterprise/laptops-workstations/nvidia-rtx-pro-6000-blackwell-workstation-edition/",
+        "h200Usd": 41109.58,
+        "h200Source": "https://www.compudevices.com/900-21010-0040-000-nvidia-h200-141gb-nvl-pcie-graphics-card",
+        "b300FromUsd": 565151.02,
+        "b300Source": "https://store.supermicro.com/us_en/8u-gpu-superserver-sys-822gs-nb3rt.html",
+        "platformAllowancesUsd": [
+          3000,
+          5000,
+          40000
+        ],
+        "b300ConfigurationAllowanceUsd": 40000,
+        "taxBasis": "Supplier tax basis not disclosed; sales tax/shipping excluded in planning scenario."
+      },
+      "salaries": {
+        "annualSysadminUsd": 103680,
+        "annualDataScientistUsd": 126800,
+        "observed": "May2025",
+        "published": "2026-05-15",
+        "basis": "BLS national occupational means used as DevOps/ML proxies.",
+        "source": "https://www.bls.gov/news.release/archives/ocwage_05152026.htm"
+      },
+      "electricity": {
+        "usdKwh": 0.1447,
+        "observed": "August2026",
+        "published": "2026-10-23",
+        "basis": "EIA national commercial average, preliminary.",
+        "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a"
+      }
+    },
+    "de": {
+      "hardware": {
+        "proEur": 18150,
+        "proSource": "https://www.grafikkarten.com/NVIDIA-RTX-PRO-6000-Blackwell-Workstation-Edition-96GB-PCIe-5.0-x16/A18631",
+        "taxBasis": "PRO includes MwSt, shipping extra. Other systems are gross planning budgets, no tax-recovery model.",
+        "platformAllowancesEur": [
+          3000,
+          5000
+        ],
+        "deepseekBudgetEur": 380000,
+        "deepseekBuildUpEur": {
+          "8H200Budget": 300000,
+          "platformIntegrationReserve": 80000
+        },
+        "kimiBudgetEur": 650000,
+        "kimiBasis": "Rounded complete-system procurement estimate, cross-check against US starting configuration + allowance; not a current German quote."
+      },
+      "salaries": {
+        "adminMonthlyGrossEur": 5536,
+        "informaticsExpertMonthlyGrossEur": 6702,
+        "observed": "2025",
+        "basis": "BA full-time gross medians, occupational proxies, not exact ML/DevOps salaries.",
+        "sources": [
+          "https://web.arbeitsagentur.de/entgeltatlas/beruf/89992?alter=1",
+          "https://web.arbeitsagentur.de/entgeltatlas/beruf/135872?region=1"
+        ]
+      },
+      "electricity": {
+        "eurKwh": 0.2058,
+        "observed": "2026S1",
+        "status": "preliminary",
+        "basis": "Eurostat non-household500–2000MWh/year incl non-recoverable taxes; not small-office tariff.",
+        "source": "https://ec.europa.eu/eurostat/statistics-explained/images/e/ef/Statistic_Explained_figures_for_Elec_2026_S1_V_1.xlsx"
+      }
+    }
+  },
+  "planningInputs": {
+    "employerOverheadPct": {
+      "ru": 30,
+      "us": 30,
+      "de": 25
+    },
+    "maintenanceAnnualPct": 3,
+    "pue": 1.2,
+    "otherMonthlyUsd": {
+      "ru": 36.357334425669244,
+      "us": 100,
+      "de": 110.14
+    },
+    "apiPaymentPct": {
+      "ru": 5,
+      "us": 0,
+      "de": 0
+    },
+    "basis": "Editable budget assumptions, not national legal/tax/benefit calculations."
+  }
+}

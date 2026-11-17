@@ -1,0 +1,20 @@
+Someone asked about the full economics of running your own AI: hardware depreciation, power, cooling, and the engineers who keep it running.
+
+I built a calculator. It includes models of different sizes, cost presets for Russia, the US and Germany, and all amounts in USD. Change the team size and monthly tokens per person, from millions to billions. Expand self-hosting costs to see the actual amounts behind the total.
+
+Download and open in your browser:
+https://github.com/suhan3z/ai-tco-calculator/raw/refs/heads/main/calculator.html
+
+One example: 50 people, Qwen3.8-27B, the Russian cost preset, over two years. An 80/20 input/output split, with no cache.
+
+At 100M tokens per person per month, API costs about $67k and self-hosting about $71k. At 1B tokens, the API bill rises to roughly $628k.
+
+In this scenario, covering hardware and setup within two years requires about 107M tokens per person per month. At 300M, investment coverage takes around 5.2 months; at 1B, around 1.4 months.
+
+Those figures assume a fixed hardware footprint. First verify that it can handle your context, concurrency and latency. If you need more nodes, recalculate.
+
+My takeaway: GPU prices and cost per million tokens are not enough. Engineering payroll and actual usage can change the decision. I want to see my own threshold and complete budget before calling self-hosting cheaper.
+
+There is also a risk that does not fit into a token price. Your API access can disappear because you have the “wrong” passport. The model works for the business, the integration works, and suddenly you cannot use the service.
+
+For a critical workflow, that is a separate reason to consider self-hosting. Control over access can justify owning hardware even when the API is cheaper.
