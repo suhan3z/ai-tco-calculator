@@ -5,7 +5,7 @@
 One HTML file with embedded CSS and ordinary JavaScript. No server, build, package installation, API key or account is required. GitHub displays source; download the file to run it. GitHub Pages is not enabled.
 
 - RU/EN switch, or append `?lang=en&region=us` / `?lang=ru&region=ru` to the local file URL.
-- Complete Russia, United States and Germany cost presets, all in USD.
+- Complete Russia, United States and Germany cost presets. RU displays and edits RUB; EN displays and edits USD.
 - Editable team size, monthly input/output tokens per person, hardware, depreciation, engineering payroll, electricity/cooling, maintenance and setup.
 - Six model scenarios on a common chart. Four have local hardware budgets; two are API-only.
 - A purchase-coverage threshold and a button to try that workload without changing headcount.
@@ -43,6 +43,6 @@ Qwen3.8 uses the quoted DeepInfra BF16 promotional rate; expiry is unknown. B300
 
 Скачайте `calculator.html` по ссылке выше и откройте сохранённый файл в браузере. Это обычный HTML со встроенным JavaScript. Всё работает локально, без установки и сервера.
 
-Внутри RU/EN, полностью заполненные пресеты России, США и Германии, все суммы в USD. Страна меняет цены оборудования, ФОТ и эксплуатацию; команда и нагрузка сохраняются. Язык можно задать параметром `?lang=ru`, страну — `&region=ru` (также `us` и `de`).
+Внутри RU/EN, полностью заполненные пресеты России, США и Германии. В русской версии все денежные суммы и поля в рублях, в английской — в долларах. Страна меняет цены оборудования, ФОТ и эксплуатацию; команда и нагрузка сохраняются. При переключении языка введённый сценарий сохраняется, суммы пересчитываются по курсу среза 82,5143 ₽ за доллар. Язык можно задать параметром `?lang=ru`, страну — `&region=ru` (также `us` и `de`).
 
 Часть цен — котировки, часть — явно обозначенные сметы. ФОТ распределяется по занятости инженеров, мощность парка на выбранной нагрузке нужно проверять отдельно. Расчёт показывает условия покрытия вложений, а не гарантирует фактическую окупаемость.

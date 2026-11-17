@@ -1,6 +1,6 @@
 Someone asked about the full economics of running your own AI: hardware depreciation, power, cooling, and the engineers who keep it running.
 
-I built a calculator. It includes models of different sizes, cost presets for Russia, the US and Germany, and all amounts in USD. Change the team size and monthly tokens per person, from millions to billions. Expand self-hosting costs to see the actual amounts behind the total.
+I built a calculator. It includes models of different sizes, cost presets for Russia, the US and Germany, with USD in English and RUB in Russian. Change the team size and monthly tokens per person, from millions to billions. Expand self-hosting costs to see the actual amounts behind the total.
 
 Download and open in your browser:
 https://github.com/suhan3z/ai-tco-calculator/releases/latest/download/calculator.html
