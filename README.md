@@ -6,6 +6,7 @@ One HTML file with embedded CSS and ordinary JavaScript. No server, build, packa
 
 - RU/EN switch, or append `?lang=en&region=us` / `?lang=ru&region=ru` to the local file URL.
 - Complete Russia, United States and Germany cost presets. RU displays and edits RUB; EN displays and edits USD.
+- Language changes preserve the scenario, fractional input values and expanded settings. Currency conversion uses the fixed snapshot rate without changing the underlying USD calculation. Switching still works when a local viewer restricts URL updates or browser storage.
 - Editable team size, monthly input/output tokens per person, hardware, depreciation, engineering payroll, electricity/cooling, maintenance and setup.
 - Six model scenarios on a common chart. Four have local hardware budgets; two are API-only.
 - Separate thresholds for lower economic TCO and recovering the full equipment/setup budget. A short action applies the recovery workload; its selected state explains the target.
@@ -40,6 +41,10 @@ The TCO threshold equates total API and self-hosting economic costs over the sel
 Purchase coverage = (equipment + setup) / (API token bill − local operation excluding depreciation). Shared administration cancels. Threshold uses the shorter of the comparison horizon and first hardware renewal. This is allocated-budget coverage, not a cash-flow/NPV forecast. The model does not verify serving capacity, future price changes, financing, equipment sale or the need for additional nodes. Benchmark context, concurrency, throughput and latency before buying. The graph compares cost within each model; it does not claim different models deliver equivalent quality.
 
 Qwen3.8 uses the quoted DeepInfra BF16 promotional rate; expiry is unknown. B300 starting prices are lower bounds. API-only models deliberately have no invented local configuration. No calculator inputs are submitted to a server.
+
+## Regression checks
+
+Run `node --test tests/language-currency.test.cjs` with Node.js 20 or newer. No packages are required. The suite executes the embedded application script and checks language/currency round trips, input precision, all three country presets, unavailable history/storage, localized input labels and rounded cost totals. Browser rendering and native input behavior are checked separately in a browser.
 
 ## По-русски
 
